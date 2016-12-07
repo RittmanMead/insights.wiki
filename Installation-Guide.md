@@ -8,22 +8,22 @@ At a high level, the installation is to deploy the code base as a web applicatio
 2. Navigate to the WebLogic Console (`biserver:7001/console` on 11g, `biserver:9500/console` on 12c).
 3. On the left side of the screen, navigate to **Deployments** under *Domain Structure*.
 
-![](https://github.com/RittmanMead/repository/blob/master/private-docs/images/install/1.png)
+![](https://github.com/RittmanMead/insights/blob/master/private-docs/images/install/1.png)
 
 4. Click **Lock & Edit**.
 5. In the deployment summary, click the **Install** button.
 
-![](https://github.com/RittmanMead/repository/blob/master/private-docs/images/install/2.png)
+![](https://github.com/RittmanMead/insights/blob/master/private-docs/images/install/2.png)
 
 6. Navigate to the extracted directory in the next view, and it should be highlighted in bold and available for selection. Select it and click **Next**.
 
-![](https://github.com/RittmanMead/repository/blob/master/private-docs/images/install/3.png)
+![](https://github.com/RittmanMead/insights/blob/master/private-docs/images/install/3.png)
 
 7. Choose **Install this directory as an application** and click **Next**.
 8. Select to deploy the application on **All servers in the cluster**.
 9. Under *Source Accessibility*, select **I will make this deployment available from the the following location** and make sure the path matches the code directory. Also ensure that the name of the deployment is **web-api** as files in the project will expect to reference this path once it is deployed.
 
-![](https://github.com/RittmanMead/repository/blob/master/private-docs/images/install/4.png)
+![](https://github.com/RittmanMead/insights/blob/master/private-docs/images/install/4.png)
 
 10. Select **Yes, take me to the deployment's configuration screen** to go straight to the configuration page and hit **Finish**.
 11. *Optional:* This step will allow the application to automatically update as soon as changes are made in the directory. This is recommended for development and test deployments where changes are made quickly. It is not necessary in production, but a deployment restart will then be required when making changes. Switch to the **Configuration** tab and change these three options to **1**:
@@ -32,7 +32,7 @@ At a high level, the installation is to deploy the code base as a web applicatio
 * Resource Reload Check
 * JSP Page Check
 
-![](https://github.com/RittmanMead/repository/blob/master/private-docs/images/install/5.png)
+![](https://github.com/RittmanMead/insights/blob/master/private-docs/images/install/5.png)
 
 12. Click **Save** at the top and accept the creation of `Plan.xml`.
 13. On the left hand side of the screen, click **Activate Changes**.
