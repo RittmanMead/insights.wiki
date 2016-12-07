@@ -1,5 +1,3 @@
-% Technical Overview
-
 # Introduction
 
 This application is a browser-based front end data visualisation application for use with OBIEE. It has been made using a JavaScript API for the [OBIEE web services](http://docs.oracle.com/cd/E21764_01/bi.1111/e16364/soa_overview.htm#BIEIT137) and [RM's Visual Plugin Pack](https://github.com/RittmanMead/Visual-Plugin-Pack-for-OBIEE). The application itself is also client side and is written using the [AngularJS](https://angularjs.org/) framework. Many of the visualisations have been written using [D3](https://d3js.org/).
